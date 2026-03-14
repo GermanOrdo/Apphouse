@@ -1,0 +1,11 @@
+packages:
+  "zustand": "State management with built-in localStorage persistence"
+  "date-fns": "For formatting message timestamps"
+  "framer-motion": "For smooth message entrance animations and UI transitions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+
+notes:
+  - "App is pure frontend using localStorage via Zustand persist middleware"
+  - "Requires lucide-react for icons (assumed available in stack)"
+  - "Service worker and manifest added for PWA support"
